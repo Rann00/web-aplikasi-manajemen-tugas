@@ -1,0 +1,44 @@
+{% extends "layouts/base.html" %}
+
+
+{% block title %}
+    Beranda - {{ super() }}
+{% endblock %}
+
+
+{% block content %}
+    {% include  "elements/carousel.html"%}
+    <div class="container">
+        <div class="row">
+            {% for item in daftar_tugas %}
+                <div class="col-md-4 my-3">
+                    <div class="card h-100 position-relative">
+                        <div class="status_label">
+                            {% if item.status == "belum dikerjakan" %}
+                                <p class="status-label" style="background-color: red; ">{{ item.status }} <i class="fa fa-thumbs-down"></i></p>
+                            {% else %}
+                                <p class="status-label" style="background-color: blue;">{{ item.status }} <i class="fa fa-thumbs-up"></i></p>
+                            {% endif %}
+                        </div>
+                        <img src="{{ url_for('static', filename=item.file_soal) }}" class="card-img-top" alt="{{ item.judul_tugas }}" style="height: 200px; object-fit: cover;" >
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a href="{{ url_for('frontend.tampilkan_satu_tugas', id=item.id) }}">{{ item.judul_tugas }}</a>
+                            </h5>
+                        </div>
+                        <div class="card-footer">
+                            <small class="text-muted">
+                                <i class="fa fa-user" aria-hidden="true"></i> {{ item.dosen }}
+                                <br>
+                                <i class="fa fa-calendar" aria-hidden="true"></i> {{ item.deadline }}
+                                |
+                                <i class="fa fa-list" aria-hidden="true"></i> {{ item.mata_kuliah }}
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+    
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends "layouts/backend.html" %}
+
+{% block title %}
+    Ubah Hasil Belajar - {{ super() }}
+{% endblock %}
+
+{% block subcontent %}
+<h2>Ubah Hasil Belajar</h2>
+
+<form action="{{ url_for('backend.ubah_hasil_belajar', index=index) }}" method="POST">
+    <div class="mb-3">
+        <label for="semester" class="form-label">Semester</label>
+        <input type="text" class="form-control" id="semester" name="semester" value="{{ hasil.semester }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="kode_matakuliah" class="form-label">Kode Mata Kuliah</label>
+        <input type="text" class="form-control" id="kode_matakuliah" name="kode_matakuliah" value="{{ hasil.kode_matakuliah }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="mata_kuliah" class="form-label">Mata Kuliah</label>
+        <input type="text" class="form-control" id="mata_kuliah" name="mata_kuliah" value="{{ hasil.mata_kuliah }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="sks" class="form-label">SKS</label>
+        <input type="text" class="form-control" id="sks" name="sks" value="{{ hasil.sks }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="dosen_pengampu" class="form-label">Dosen Pengampu</label>
+        <input type="text" class="form-control" id="dosen_pengampu" name="dosen_pengampu" value="{{ hasil.dosen_pengampu }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="nilai" class="form-label">Nilai</label>
+        <input type="text" class="form-control" id="nilai" name="nilai" value="{{ hasil.nilai }}" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+    <a href="{{ url_for('backend.buat_hasil_belajar') }}" class="btn btn-secondary">Batal</a>
+</form>
+{% endblock %}

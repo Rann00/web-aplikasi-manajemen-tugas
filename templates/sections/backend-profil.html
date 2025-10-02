@@ -1,0 +1,33 @@
+{% extends "layouts/backend.html" %}
+
+
+{% block title %}
+    Profil - {{ super() }}
+{% endblock %}
+
+
+{% block subcontent %}
+    <form action="{{ url_for('backend.buat_profil') }}" method="POST">
+    <div class="mb-3">
+        <label for="nama_pt" class="form-label">Nama Perguruan Tinggi</label>
+        <input type="text" class="form-control" id="nama_pt" name="nama_pt" value="{{ profil.nama_pt }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="singkatan_pt" class="form-label">Singkatan Perguruan Tinggi</label>
+        <input type="text" class="form-control" id="singkatan_pt" name="singkatan_pt" value="{{ profil.singkatan_pt }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="kode_pt" class="form-label">Kode Perguruan Tinggi</label>
+        <input type="text" class="form-control" id="kode_pt" name="kode_pt" value="{{ profil.kode_pt }}" required>
+    </div>
+    <div class="mb-3">
+        <label for="deskripsi_pt" class="form-label">Deskripsi Perguruan Tinggi</label>
+        <textarea class="form-control" id="deskripsi_pt" name="deskripsi_pt" rows="5" required>{{ profil.deskripsi_pt }}</textarea>
+    </div>
+    <div class="mb-3">
+        <label for="alamat_pt" class="form-label">Alamat Perguruan Tinggi</label>
+        <textarea class="form-control" id="alamat_pt" name="alamat_pt" rows="3" required>{{ profil.alamat_pt }}</textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Simpan</button>
+    </form>
+{% endblock %}

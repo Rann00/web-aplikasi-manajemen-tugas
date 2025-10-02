@@ -1,0 +1,20 @@
+{% extends "layouts/backend.html" %}
+
+
+{% block title %}
+    Status - {{ super() }}
+{% endblock %}
+
+
+{% block subcontent %}
+    <form action="{{ url_for('backend.update_status') }}" method="POST" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label for="status" class="form-label">Status</label>
+            <select class="form-select" id="status" name="status" required>
+                <option value="belum dikerjakan">Belum Dikerjakan</option>
+                <option value="sudah dikerjakan">Sudah Dikerjakan</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Simpan</button>
+    </form>
+{% endblock %}

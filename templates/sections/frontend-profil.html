@@ -1,0 +1,18 @@
+{% extends "layouts/base.html" %}
+
+
+{% block title %}
+    Profil - {{ super() }}
+{% endblock %}
+
+{% block content %}
+
+    <div class="container py-5 my-3">
+        <h5>{{ profil.nama_pt }} ({{ profil.singkatan_pt }})</h5>
+        <img src="{{ url_for('static', filename=profil.logo) }}" class="card-img-top rounded-circle mt-3 mx-auto d-block" alt="Foto Logo" style="width: 200px; height: 200px; object-fit: cover;">
+        <p>Kode: {{ profil.kode_pt }}</p>
+        <p>{{ profil.deskripsi_pt }}</p>
+        <p>Alamat: {{ profil.alamat_pt }}</p>
+    </div>
+
+{% endblock content %}

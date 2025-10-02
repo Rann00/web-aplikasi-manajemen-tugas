@@ -1,0 +1,36 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Rincihan Tugas{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <div class="card position-relative">
+                <img src="{{ url_for('static', filename=tugas.file_soal) }}" class="card-img-top" alt="{{ tugas.judul_tugas }}">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="card-title mb-0">{{ tugas.judul_tugas }}</h5>
+                        {% if tugas.status == "belum dikerjakan" %}
+                            <form action="{{ url_for('backend.ubah_status_tugas', id=tugas.id) }}" method="POST" class="ml-3">
+                                <button type="submit" class="btn btn-primary btn-sm">Tandai Sudah Dikerjakan</button>
+                            </form>
+                        {% endif %}
+                    </div>
+                    {% if tugas.status == "belum dikerjakan" %}
+                        <p style="font-size:14px; color:red; margin-top:5px;">({{ tugas.status }})</p>
+                    {% else %}
+                        <p style="font-size:14px; color:blue; margin-top:5px;">({{ tugas.status }})</p>
+                    {% endif %}
+                    <hr>
+                    <p style="margin-bottom:-2px;">Ket:</p>
+                    <p class="card-text">{{ tugas.keterangan }}</p>
+                    <p class="card-text" style=" color:red; font-weight:bold;">Deadline: {{ tugas.deadline }} (Buruan dikerjain!)</p>
+                    <hr>
+                    <p class="card-text"><small class="text-muted">Diberikan tugas pada tanggal {{ tugas.tanggal_pemberian_soal }} oleh Bapak/Ibu {{ tugas.dosen }} pada mata kuliah {{ tugas.mata_kuliah }}.</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

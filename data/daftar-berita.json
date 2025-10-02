@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "judul": "Pembangunan Jembatan Baru Selesai",
+        "thumbnail": "berita/1.jpg",
+        "isi": "Jembatan baru yang menghubungkan kota A dan kota B akhirnya selesai dibangun setelah 2 tahun pengerjaan.",
+        "tanggal": "2024-07-01",
+        "penulis": "Andi Pratama",
+        "kategori": "Infrastruktur"
+    },
+    {
+        "id": 2,
+        "judul": "Peluncuran Produk Terbaru dari TechCorp",
+        "thumbnail": "berita/2.jpg",
+        "isi": "TechCorp resmi meluncurkan produk terbarunya yang diharapkan dapat mengubah pasar teknologi.",
+        "tanggal": "2024-07-02",
+        "penulis": "Rina Susanti",
+        "kategori": "Teknologi"
+    },
+    {
+        "id": 3,
+        "judul": "Festival Musik Tahunan di Kota C",
+        "thumbnail": "berita/3.jpg",
+        "isi": "Festival musik tahunan di kota C berlangsung meriah dengan ribuan penonton yang hadir.",
+        "tanggal": "2024-07-03",
+        "penulis": "Budi Setiawan",
+        "kategori": "Hiburan"
+    },
+    {
+        "id": 4,
+        "judul": "Peningkatan Produksi Pertanian di Desa D",
+        "thumbnail": "berita/4.jpg",
+        "isi": "Desa D berhasil meningkatkan produksi pertanian mereka hingga 20% dibanding tahun lalu.",
+        "tanggal": "2024-07-04",
+        "penulis": "Siti Aminah",
+        "kategori": "Pertanian"
+    },
+    {
+        "id": 5,
+        "judul": "Konferensi Internasional tentang Perubahan Iklim",
+        "thumbnail": "berita/5.jpg",
+        "isi": "Konferensi internasional tentang perubahan iklim dihadiri oleh lebih dari 50 negara di dunia.",
+        "tanggal": "2024-07-05",
+        "penulis": "Dewi Lestari",
+        "kategori": "Lingkungan"
+    },
+    {
+        "id": 6,
+        "judul": "Pembukaan Pusat Perbelanjaan Baru di Kota E",
+        "thumbnail": "berita/6.jpg",
+        "isi": "Pusat perbelanjaan baru di kota E resmi dibuka dengan berbagai penawaran menarik bagi pengunjung.",
+        "tanggal": "2024-07-06",
+        "penulis": "Fajar Nugroho",
+        "kategori": "Ekonomi"
+    },
+    {
+        "id": 7,
+        "judul": "Program Vaksinasi Gratis di Desa F",
+        "thumbnail": "berita/7.jpg",
+        "isi": "Desa F melaksanakan program vaksinasi gratis untuk seluruh warganya sebagai upaya pencegahan penyakit.",
+        "tanggal": "2024-07-07",
+        "penulis": "Gina Puspita",
+        "kategori": "Kesehatan"
+    },
+    {
+        "id": 8,
+        "judul": "Pertunjukan Teater Klasik Mendapat Apresiasi",
+        "thumbnail": "berita/8.jpg",
+        "isi": "Pertunjukan teater klasik yang diselenggarakan di kota G mendapat apresiasi tinggi dari penonton.",
+        "tanggal": "2024-07-08",
+        "penulis": "Hendra Wijaya",
+        "kategori": "Seni"
+    },
+    {
+        "id": 9,
+        "judul": "Peresmian Taman Kota Baru di Kota H",
+        "thumbnail": "berita/9.jpg",
+        "isi": "Taman kota baru di kota H diresmikan dengan fasilitas yang lengkap untuk masyarakat.",
+        "tanggal": "2024-07-09",
+        "penulis": "Irma Suryani",
+        "kategori": "Infrastruktur"
+    },
+    {
+        "id": 10,
+        "judul": "Pelatihan Digital Marketing untuk UMKM",
+        "thumbnail": "berita/10.jpg",
+        "isi": "Pelatihan digital marketing untuk UMKM di kota I mendapat sambutan positif dari para peserta.",
+        "tanggal": "2024-07-10",
+        "penulis": "Joko Santoso",
+        "kategori": "Ekonomi"
+    },
+    {
+        "id": 11,
+        "judul": "Penemuan Spesies Baru di Hutan J",
+        "thumbnail": "berita/11.jpg",
+        "isi": "Para ilmuwan menemukan spesies baru di hutan J yang belum pernah teridentifikasi sebelumnya.",
+        "tanggal": "2024-07-11",
+        "penulis": "Kiki Anggraini",
+        "kategori": "Ilmu Pengetahuan"
+    },
+    {
+        "id": 12,
+        "judul": "Kejuaraan Nasional Atletik di Kota K",
+        "thumbnail": "berita/12.jpg",
+        "isi": "Kejuaraan nasional atletik di kota K berlangsung dengan kompetisi yang sangat ketat.",
+        "tanggal": "2024-07-12",
+        "penulis": "Lina Hartati",
+        "kategori": "Olahraga"
+    },
+    {
+        "id": 13,
+        "judul": "Peluncuran Film Animasi Terbaru",
+        "thumbnail": "berita/13.jpg",
+        "isi": "Film animasi terbaru berhasil mencuri perhatian penonton dengan cerita yang menarik dan animasi yang memukau.",
+        "tanggal": "2024-07-13",
+        "penulis": "Mira Puspa",
+        "kategori": "Hiburan"
+    },
+    {
+        "id": 14,
+        "judul": "Penghargaan untuk Guru Berprestasi di Kota L",
+        "thumbnail": "berita/14.jpg",
+        "isi": "Guru berprestasi di kota L mendapat penghargaan atas dedikasi dan inovasi mereka dalam dunia pendidikan.",
+        "tanggal": "2024-07-14",
+        "penulis": "Nina Wahyuni",
+        "kategori": "Pendidikan"
+    },
+    {
+        "id": 15,
+        "judul": "Ekspansi Jaringan Kereta Cepat",
+        "thumbnail": "berita/15.jpg",
+        "isi": "Proyek ekspansi jaringan kereta cepat mulai dikerjakan dan diharapkan selesai dalam tiga tahun ke depan.",
+        "tanggal": "2024-07-15",
+        "penulis": "Oscar Saputra",
+        "kategori": "Transportasi"
+    }
+]

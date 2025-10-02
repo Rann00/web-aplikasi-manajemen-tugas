@@ -1,0 +1,146 @@
+{% extends "layouts/backend.html" %}
+
+{% block title %}
+    Dasbor - {{ super() }}
+{% endblock %}
+
+{% block subcontent %}
+    <div class="container-fluid">
+        <!-- Welcome Message -->
+        <div class="row">
+            <div class="col-12 my-4">
+                <h3>Halo, selamat datang di halaman user</h3>
+                <p>Selamat datang kembali, <strong>Rama Apriando</strong>. Berikut adalah ringkasan aktivitas terbaru.</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3 my-2">
+                <div class="card text-white bg-primary h-100">
+                    <div class="card-body" style="text-align:center; height:100%;">
+                        <h5 class="card-title" style="font-size:18px;">Total Tugas</h5>
+                        <p class="card-text display-4 count" data-count="{{ total_tugas }}">0</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 my-2">
+                <div class="card text-white {% if belum_dikerjakan > 0 %}bg-danger{% else %}bg-secondary{% endif %} h-100">
+                    <div class="card-body" style="text-align:center; height:100%;">
+                        <h5 class="card-title" style="font-size:16px;">Belum Dikerjakan</h5>
+                        <p class="card-text display-4 count" data-count="{{ belum_dikerjakan }}">0</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 my-2">
+                <div class="card text-white {% if sudah_dikerjakan > 0 %}bg-success{% else %}bg-secondary{% endif %} h-100">
+                    <div class="card-body" style="text-align:center; height:100%;">
+                        <h5 class="card-title" style="font-size:16px;">Sudah Dikerjakan</h5>
+                        <p class="card-text display-4 count" data-count="{{ sudah_dikerjakan }}">0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-12 my-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title">Aktivitas Terbaru</h5>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Nama Tugas</th>
+                                    <th>Mata Kuliah</th>
+                                    <th>Dosen</th>
+                                    <th>Deadline</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for aktivitas in tugas %}
+                                <tr>
+                                    <td>{{ loop.index }}</td>
+                                    <td>{{ aktivitas.judul_tugas }}</td>
+                                    <td>{{ aktivitas.mata_kuliah }}</td>
+                                    <td>{{ aktivitas.dosen }}</td>
+                                    <td>{{ aktivitas.deadline.strftime('%Y-%m-%d') }}</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12 my-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title">Statistik Tugas</h5>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="taskChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Counting Animation
+            const counters = document.querySelectorAll('.count');
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-count');
+                    const count = +counter.innerText;
+                    const speed = 200; 
+
+                    const increment = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + increment);
+                        setTimeout(updateCount, 1);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+
+            var ctx = document.getElementById('taskChart').getContext('2d');
+            var taskChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Total Tugas', 'Sudah Dikerjakan', 'Belum Dikerjakan'],
+                    datasets: [{
+                        label: 'Jumlah Tugas',
+                        data: [{{ total_tugas }}, {{ sudah_dikerjakan }}, {{ belum_dikerjakan }}],
+                        backgroundColor: [
+                            'rgba(54, 162, 235, 0.2)',
+                            'rgba(75, 192, 192, 0.2)',
+                            'rgba(255, 99, 132, 0.2)'
+                        ],
+                        borderColor: [
+                            'rgba(54, 162, 235, 1)',
+                            'rgba(75, 192, 192, 1)',
+                            'rgba(255, 99, 132, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+{% endblock %}

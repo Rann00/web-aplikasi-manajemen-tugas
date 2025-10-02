@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "judul_tugas": "Json vs scv",
+        "file_soal": "tugas/9d2e8896750899.5eb54f3381452.png",
+        "mata_kuliah": "Pemorgraman Berorientasi Objek 4A",
+        "dosen": "Hartono, S.Pd., MTI",
+        "keterangan": "Pada pertemuan sebelumnya membaca data dari file csv, sekarang dari file json menggunakan framework flask",
+        "tanggal_pemberian_soal": "2024-07-12",
+        "deadline": "2024-07-19",
+        "status": "sudah dikerjakan"
+    },
+    {
+        "id": 2,
+        "judul_tugas": "Membuat BAB 3 Metodologi Penelitian",
+        "file_soal": "tugas/BELAJAR_MUDAH_METODOLOGI_PENELITIAN.jpg",
+        "mata_kuliah": "Metodologi Penelitian 4A",
+        "dosen": "Husnul Khatimah, S.Kom., M.T.I",
+        "keterangan": "Menyelesaikan bab 3 sampai dengan lampiran dan mengumpulkan bab 1 sampai 2, melakukan wawancara ke mts 1 senin nanti agar ada draft pertanyaan yang akan diletakkan di lampiran",
+        "tanggal_pemberian_soal": "2024-07-10",
+        "deadline": "2024-07-17",
+        "status": "sudah dikerjakan"
+    },
+    {
+        "id": 3,
+        "judul_tugas": "Membuat PPT Tugas Akhir",
+        "file_soal": "tugas/th_5.jpeg",
+        "mata_kuliah": "Pemrograman Game 6A",
+        "dosen": "Ryan Aji Wijaya, S.Kom., M.M.S.I",
+        "keterangan": "Membuat ppt yang berisi latar belakang, rumusan masalah, tujuan, uml terdiri dari use case, squence, dan kesimpulan",
+        "tanggal_pemberian_soal": "2024-07-11",
+        "deadline": "2024-07-18",
+        "status": "belum dikerjakan"
+    },
+    {
+        "id": 4,
+        "judul_tugas": "Membuat proposal kewirausahaan",
+        "file_soal": "tugas/th_6.jpeg",
+        "mata_kuliah": "Kewirausahaan IVA",
+        "dosen": "YUNI ELMITA SARI, S,P., M.Si.",
+        "keterangan": "Dibuat sesuai dengan panduan pkm-kewirausahaan yang dikirim ibu, membuat video promosi produk juga, jangan lupa lampirkan file foto di lampiran sebagai bukti pembelian",
+        "tanggal_pemberian_soal": "2024-07-15",
+        "deadline": "2024-07-22",
+        "status": "belum dikerjakan"
+    },
+    {
+        "id": 5,
+        "judul_tugas": "Membuat UML",
+        "file_soal": "tugas/wonyoung-ive-either-way-4k-wallpaper-uhdpaper.com-1551m.jpg",
+        "mata_kuliah": "Analisis dan Perancangan Sistem Informasi 4A",
+        "dosen": "Abu Jihad Plaza R, S.Kom., M.T.I",
+        "keterangan": "Buat pdf dan file draw,io dijadikan rar dan diupload di google drive",
+        "tanggal_pemberian_soal": "2024-07-17",
+        "deadline": "2024-07-24",
+        "status": "sudah dikerjakan"
+    }
+]

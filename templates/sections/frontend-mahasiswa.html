@@ -1,0 +1,49 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}
+    Mahasiswa - {{ super() }}
+{% endblock %}
+
+{% block content %}
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="{{ url_for('static', filename=mahasiswa.foto) }}" class="card-img-top rounded-circle mt-3 mx-auto d-block" alt="Foto Mahasiswa" style="width: 200px; height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title text-center" style="font-weight:bold;">{{ mahasiswa.nama_mahasiswa }}</h5>
+                        <hr>
+                        <p class="card-text">NPM: {{ mahasiswa.npm }}</p>
+                        <p class="card-text">Fakultas: {{ mahasiswa.fakultas }}</p>
+                        <p class="card-text">Prodi: {{ mahasiswa.prodi }}</p>
+                        <p class="card-text">Semester: {{ mahasiswa.semester }}</p>
+                        <p class="card-text">Kelas: {{ mahasiswa.kelas }}</p>
+                        <p class="card-text">Tanggal Lahir: {{ mahasiswa.tanggal_lahir }}</p>
+                        <p class="card-text">Jenis Kelamin: {{ mahasiswa.jenis_kelamin }}</p>
+                        <p class="card-text">Alamat: {{ mahasiswa.alamat_mahsiswa }}</p>
+                        <p class="card-text">No HP: {{ mahasiswa.no_hp }}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-8">
+                <div class="card mb-4 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fa fa-info-circle" aria-hidden="true"></i> Deskripsi Singkat</h5>
+                        <p class="card-text">{{ mahasiswa.moto }}</p>
+                    </div>
+                </div>
+                <div class="card mb-4 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fa fa-tasks" aria-hidden="true"></i> Aktivitas Mahasiswa</h5>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="fa fa-trophy" aria-hidden="true"></i> Prestasi: {{ mahasiswa.prestasi }}</li>
+                            <li class="list-group-item"><i class="fa fa-users" aria-hidden="true"></i> Organisasi: {{ mahasiswa.organisasi }}</li>
+                            <li class="list-group-item"><i class="fa fa-project-diagram" aria-hidden="true"></i> Proyek: {{ mahasiswa.proyek }}</li>
+                            <li class="list-group-item"><i class="fa fa-briefcase" aria-hidden="true"></i> Pengalaman Kerja: {{ mahasiswa.pengalaman_kerja }}</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

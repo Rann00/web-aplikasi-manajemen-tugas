@@ -1,0 +1,42 @@
+<div class="container">
+    <a class="navbar-brand" href="{{ url_for('frontend.tampilkan_banyak_tugas') }}">
+        <img src="{{ url_for('frontend.static', filename='logo2.png') }}" alt="Logo" height="35px">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+                <a class="nav-link" href="{{ url_for('frontend.beranda') }}">
+                    <i class="fas fa-home" style="right:2px;"></i> Home
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ url_for('frontend.tampilkan_list_tugas') }}">
+                    <i class="fas fa-newspaper" style="right:2px;"></i> Daftar Tugas
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ url_for('frontend.mahasiswa') }}">
+                    <i class="fas fa-user-graduate" style="right:2px;"></i> Mahasiswa
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ url_for('frontend.hasil_belajar') }}">
+                    <i class="fas fa-graduation-cap" style="right:2px;"></i> Hasil Belajar
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ url_for('frontend.profil') }}">
+                    <i class="fas fa-school" style="right:2px;"></i> UMKO
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ url_for('frontend.dasbor') }}">
+                    <i class="fa fa-gear" aria-hidden="true" style="right:2px;"></i> User
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,26 @@
+[
+    {
+        "semester": "1",
+        "kode_matakuliah": "PSTI21052",
+        "mata_kuliah": "Pemrograman Dasar",
+        "sks": 3,
+        "dosen_pengampu": "YULINA, S.Kom., MMSI",
+        "nilai": 3.33
+    },
+    {
+        "semester": "1",
+        "kode_matakuliah": "PSTI21043",
+        "mata_kuliah": "Algoritma dan Struktur Data",
+        "sks": 3,
+        "dosen_pengampu": "Hartono, S.Pd., M.T.I",
+        "nilai": 4.0
+    },
+    {
+        "semester": "2",
+        "kode_matakuliah": "PSTI21102",
+        "mata_kuliah": "Aljabar Linear",
+        "sks": 2,
+        "dosen_pengampu": "VENTY MEILASARI, S.Pd., M.Pd.",
+        "nilai": 4.0
+    }
+]

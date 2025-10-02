@@ -1,0 +1,11 @@
+<div class="sidebar-heading py-3 d-flex align-items-center" style="background-color:#610a0a; color:#fff;">
+    <img src="{{ url_for('static', filename='mhs/rama.jpg') }}" alt="Profile Picture" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; margin-right: 2px; border: 2px solid #000;">
+    <span style="margin-left: 10px;">Rama Apriando</span>
+</div>
+<div class="list-group list-group-flush">
+    <a href="{{ url_for('frontend.dasbor') }}" class="list-group-item list-group-item-action"><i class="fas fa-tachometer-alt" style="margin-right:4px;"></i>Dasbor</a>
+    <a href="{{ url_for('backend.buat_tugas') }}" class="list-group-item list-group-item-action"><i class="fas fa-tasks" style="margin-right:4px;"></i>Tugas</a>
+    <a href="{{ url_for('backend.buat_mahasiswa') }}" class="list-group-item list-group-item-action"><i class="fas fa-user-graduate" style="margin-right:4px;"></i>Mahasiswa</a>
+    <a href="{{ url_for('backend.buat_hasil_belajar') }}" class="list-group-item list-group-item-action"><i class="fas fa-graduation-cap" style="margin-right:4px;"></i> Hasil Belajar</a>
+    <a href="{{ url_for('backend.buat_profil') }}" class="list-group-item list-group-item-action"><i class="fas fa-university" style="margin-right:4px;"></i>UMKO</a>
+</div>
